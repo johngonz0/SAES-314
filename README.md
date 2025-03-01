@@ -5,7 +5,7 @@
 This is a simplified version of AES for MATH-314 section 0001
 Written by John Gonsalves, Daniel Anoruo, and Alexander Parker
 
-* We converted it from a jupyter notebook to a executable pyhton script due
+- We converted it from a jupyter notebook to a executable pyhton script due
 to the provided nose module for testing being deprecated, and just so it was easier for us to work on.
 
 ## Requirements
